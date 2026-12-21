@@ -1,6 +1,6 @@
 ### Padamjit (Padam) Sandhu
 
-Staff Software Engineer at PayPal, based in Chicago, building fraud-prevention user experiences along with risk interfaces and developer-facing tools that help AI coding agents write correct UI code. I also maintain open-source agent tools and HTTP benchmarks, and publish papers on automated code generation. All opinions and GitHub repos here are my own.
+Senior Software Engineer at PayPal, based in Chicago, building fraud-prevention user experiences along with risk interfaces and developer-facing tools that help AI coding agents write correct UI code. I also maintain open-source agent tools and HTTP benchmarks, and publish papers on automated code generation. All opinions and GitHub repos here are my own.
 
 - **Website:** [padamsandhu.github.io](https://padamsandhu.github.io/)
 - **Connect:** [Book a call (Calendly)](https://calendly.com/sandhp7) · [sandhp7@gmail.com](mailto:sandhp7@gmail.com)
